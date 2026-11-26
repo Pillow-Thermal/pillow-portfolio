@@ -2,6 +2,9 @@
 
 赵一明 / Yiming Zhao 的个人简历与作品集。双语静态站点，构建时自动同步 GitHub 公开仓库，部署在 Cloudflare Pages。
 
+- **线上地址**：https://pillow-portfolio.pages.dev
+- **GitHub 仓库**：https://github.com/Pillow-Thermal/pillow-portfolio
+
 ## 技术栈
 
 - **Astro 7** — 静态站点生成
@@ -43,18 +46,26 @@ npm run preview
 
 ## 部署到 Cloudflare Pages
 
+站点已经通过 Cloudflare Pages 的 Git 集成上线。当前配置：
+
+1. Cloudflare Pages 项目：`pillow-portfolio`
+2. 生产分支：`main`
+3. 框架预设：`Astro`
+4. 构建命令：`npm run build`
+5. 输出目录：`dist`
+6. 环境变量：`NODE_VERSION=22`
+
+之后每次推送到 `main`，Cloudflare Pages 会自动重新构建并部署。若需要在新账号下复现：
+
 1. 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)。
 2. 进入 **Workers & Pages → Create → Pages → Connect to Git**。
 3. 授权 GitHub，选择 `Pillow-Thermal/pillow-portfolio`。
-4. 构建设置：
-   - **Framework preset**: `Astro`
-   - **Build command**: `npm run build`
-   - **Build output directory**: `dist`
-   - **Node version**: `22`（在环境变量里加 `NODE_VERSION=22`）
+4. 按上面的构建设置填写。
 5. 点击 **Save and Deploy**。
-6. 部署完成后，把 `astro.config.mjs` 里的 `site` 和 `src/data/profile.ts` 里的 `site.url` 改成实际的 `https://<project>.pages.dev`，再提交一次。
 
-仓库已包含 `public/favicon.svg` 和 `public/og.svg`，无需额外配置。
+`astro.config.mjs` 和 `src/data/profile.ts` 里的站点地址已经指向 `https://pillow-portfolio.pages.dev`；如果更换项目名，需要同步修改这两处。
+
+仓库包含 `public/favicon.svg`、`public/og.png`、`public/_headers` 和 `public/robots.txt`。
 
 ## 内容修改
 
@@ -74,8 +85,11 @@ npm run preview
 ```text
 .
 ├── public/
+│   ├── _headers
 │   ├── favicon.svg
-│   └── og.svg
+│   ├── og.png
+│   ├── og.svg
+│   └── robots.txt
 ├── scripts/
 │   └── fetch-github.mjs
 ├── src/
