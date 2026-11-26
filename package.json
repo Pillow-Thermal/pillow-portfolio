@@ -1,0 +1,15 @@
+{
+  "name": "pillow-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "赵一明 / Yiming Zhao — personal portfolio and resume",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/fetch-github.mjs && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.4.13"
+  }
+}

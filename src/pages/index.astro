@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import Portfolio from '../components/Portfolio.astro';
+import { profile } from '../data/profile';
+
+const t = profile.zh;
+---
+
+<Base lang="zh" title={t.metaTitle} description={t.metaDescription} canonicalPath="/">
+  <Portfolio lang="zh" />
+</Base>

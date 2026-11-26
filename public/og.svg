@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Yiming Zhao — Computer Science, Big Data Track">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1c1b18" stroke-opacity=".055" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#f6f3ea" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <rect x="72" y="64" width="72" height="1" fill="#8a3a2e" />
+  <text x="164" y="70" font-family="'SFMono-Regular', Consolas, monospace" font-size="14" letter-spacing="4" fill="#8a3a2e">RESUME / PORTFOLIO · 2026</text>
+  <text x="72" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="118" fill="#1c1b18">Yiming Zhao</text>
+  <text x="76" y="356" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#716b60">赵一明</text>
+  <line x1="72" y1="410" x2="1128" y2="410" stroke="#1c1b18" stroke-opacity=".18" />
+  <text x="72" y="462" font-family="'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#1c1b18">Computer Science · Big Data Track</text>
+  <text x="72" y="500" font-family="'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="18" fill="#716b60">China University of Geosciences (Wuhan) · Class of 2028</text>
+  <text x="72" y="568" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="2" fill="#716b60">GITHUB.COM/PILLOW-THERMAL</text>
+  <g transform="translate(1010 480)">
+    <circle r="72" fill="none" stroke="#8a3a2e" stroke-width="1.5" />
+    <circle r="63" fill="none" stroke="#8a3a2e" stroke-width="1" stroke-dasharray="3 5" />
+    <text y="-4" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="20" letter-spacing="3" fill="#8a3a2e">CUG</text>
+    <text y="22" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="9" letter-spacing="2" fill="#8a3a2e">2024—2028</text>
+    <text y="38" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing="2" fill="#8a3a2e">WUHAN</text>
+  </g>
+</svg>

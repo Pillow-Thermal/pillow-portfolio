@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ZY">
+  <rect width="64" height="64" fill="#f6f3ea" />
+  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#1c1b18" stroke-width="2" />
+  <rect x="6" y="6" width="52" height="3" fill="#8a3a2e" />
+  <text x="32" y="41" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="1" fill="#1c1b18">ZY</text>
+</svg>
