@@ -3,12 +3,24 @@
   "profile": {
     "name": "",
     "bio": "",
-    "public_repos": 0,
+    "public_repos": 1,
     "followers": 1,
     "following": 1,
     "avatar_url": "https://avatars.githubusercontent.com/u/219495891?v=4",
     "html_url": "https://github.com/Pillow-Thermal"
   },
-  "repos": [],
-  "fetched_at": "2026-11-26T13:33:52.996Z"
+  "repos": [
+    {
+      "name": "pillow-portfolio",
+      "description": "Personal portfolio and resume — Astro, bilingual, deployed on Cloudflare Pages.",
+      "html_url": "https://github.com/Pillow-Thermal/pillow-portfolio",
+      "homepage": "",
+      "language": "CSS",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-26T14:26:29Z",
+      "topics": []
+    }
+  ],
+  "fetched_at": "2026-11-26T14:26:49.334Z"
 }
